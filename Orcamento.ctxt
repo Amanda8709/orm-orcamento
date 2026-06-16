@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Orcamento
+comment1.params=
+comment1.target=Orcamento()
+comment2.params=
+comment2.target=int\ getId()
+comment3.params=id
+comment3.target=void\ setId(int)
+comment4.params=
+comment4.target=java.lang.String\ getDescricao()
+comment5.params=descricao
+comment5.target=void\ setDescricao(java.lang.String)
+comment6.params=
+comment6.target=double\ getValor()
+comment7.params=valor
+comment7.target=void\ setValor(double)
+numComments=8
